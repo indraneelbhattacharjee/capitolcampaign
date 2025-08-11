@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favicon Generator Instructions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .step {
+            background: #f5f5f5;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        code {
+            background: #e0e0e0;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        .important {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Favicon Generation Instructions</h1>
+    
+    <div class="important">
+        <strong>Important:</strong> You need to generate actual favicon files from your CC-logo.png to complete the setup.
+    </div>
+
+    <h2>Required Favicon Files</h2>
+    <p>Create these files in the <code>public/</code> directory:</p>
+    
+    <div class="step">
+        <h3>Standard Favicons</h3>
+        <ul>
+            <li><code>favicon.ico</code> - 16x16, 32x32, 48x48 (multi-size ICO file)</li>
+            <li><code>favicon-16x16.png</code> - 16x16 pixels</li>
+            <li><code>favicon-32x32.png</code> - 32x32 pixels</li>
+        </ul>
+    </div>
+
+    <div class="step">
+        <h3>Apple Touch Icons</h3>
+        <ul>
+            <li><code>apple-touch-icon.png</code> - 180x180 pixels</li>
+            <li><code>apple-touch-icon-152x152.png</code> - 152x152 pixels</li>
+            <li><code>apple-touch-icon-144x144.png</code> - 144x144 pixels</li>
+            <li><code>apple-touch-icon-120x120.png</code> - 120x120 pixels</li>
+            <li><code>apple-touch-icon-114x114.png</code> - 114x114 pixels</li>
+            <li><code>apple-touch-icon-76x76.png</code> - 76x76 pixels</li>
+            <li><code>apple-touch-icon-72x72.png</code> - 72x72 pixels</li>
+            <li><code>apple-touch-icon-60x60.png</code> - 60x60 pixels</li>
+            <li><code>apple-touch-icon-57x57.png</code> - 57x57 pixels</li>
+        </ul>
+    </div>
+
+    <div class="step">
+        <h3>Android Chrome Icons</h3>
+        <ul>
+            <li><code>android-chrome-192x192.png</code> - 192x192 pixels</li>
+            <li><code>android-chrome-512x512.png</code> - 512x512 pixels</li>
+        </ul>
+    </div>
+
+    <div class="step">
+        <h3>Windows Tiles</h3>
+        <ul>
+            <li><code>mstile-150x150.png</code> - 150x150 pixels</li>
+            <li><code>mstile-144x144.png</code> - 144x144 pixels</li>
+        </ul>
+    </div>
+
+    <h2>How to Generate Favicons</h2>
+    
+    <div class="step">
+        <h3>Option 1: Online Favicon Generators</h3>
+        <ul>
+            <li><a href="https://realfavicongenerator.net/" target="_blank">RealFaviconGenerator.net</a> - Upload your CC-logo.png</li>
+            <li><a href="https://favicon.io/" target="_blank">Favicon.io</a> - Simple and fast</li>
+            <li><a href="https://www.favicon-generator.org/" target="_blank">Favicon Generator</a> - Comprehensive</li>
+        </ul>
+    </div>
+
+    <div class="step">
+        <h3>Option 2: Image Editing Software</h3>
+        <ul>
+            <li>Photoshop, GIMP, or Figma</li>
+            <li>Resize your CC-logo.png to each required size</li>
+            <li>Export as PNG files</li>
+            <li>For ICO files, use online converters</li>
+        </ul>
+    </div>
+
+    <div class="step">
+        <h3>Option 3: Command Line (if you have ImageMagick)</h3>
+        <pre><code># Install ImageMagick first, then run:
+convert CC-logo.png -resize 16x16 favicon-16x16.png
+convert CC-logo.png -resize 32x32 favicon-32x32.png
+convert CC-logo.png -resize 180x180 apple-touch-icon.png
+# ... and so on for all sizes</code></pre>
+    </div>
+
+    <h2>After Generating Favicons</h2>
+    <ol>
+        <li>Place all generated files in the <code>public/</code> directory</li>
+        <li>Restart your React development server</li>
+        <li>Test on different devices and browsers</li>
+        <li>Clear browser cache if needed</li>
+    </ol>
+
+    <div class="important">
+        <strong>Note:</strong> The HTML and manifest files are already configured to use these favicon files. Once you generate and place them in the public directory, they will automatically be used by the website.
+    </div>
+</body>
+</html>

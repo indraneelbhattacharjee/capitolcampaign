@@ -1,70 +1,125 @@
-# Getting Started with Create React App
+# Capitol Campaigns
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<div align="center">
+  <img src="public/CC-logo.png" alt="Capitol Campaigns Logo" width="300" height="auto">
+</div>
 
-## Available Scripts
+## 🏛️ Political Fundraising & Campaign Services
 
-In the project directory, you can run:
+**Capitol Campaigns** provides comprehensive campaign services for political organizations and candidates. From eye-catching Independent Expenditures to securing neighborhood support, we're your dedicated partner in political success.
 
-### `npm start`
+### 📍 Location
+**Sacramento, CA** - Serving campaigns across California and beyond.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🎯 Our Services
 
-### `npm test`
+### **Independent Expenditures**
+Eye-catching campaigns that get you noticed and drive results.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### **Neighborhood Support**
+Building grassroots connections and securing local backing for your projects.
 
-### `npm run build`
+### **Fundraising**
+Strategic fundraising campaigns that maximize donor engagement and contributions.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### **Voter Outreach**
+Comprehensive voter engagement strategies to connect with your constituency.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### **Media Relations**
+Professional media management and public relations support.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### **Campaign Management**
+End-to-end campaign management from strategy to execution.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🏆 Why Choose Capitol Campaigns?
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### **We Are Activists & Realists**
+- Passionate about your cause
+- Honest about what you need to win
+- Committed to progress and results
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### **Dedicated & Creative**
+- More dedicated than the competition
+- More creative in our approach
+- More cost-effective for your budget
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### **Results-Driven**
+- We don't just tell you what you want to hear
+- We tell you what you need to know to win
+- Our clients consistently achieve their goals
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🚀 Getting Started
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
 
-### Code Splitting
+### Installation
+```bash
+# Clone the repository
+git clone https://github.com/indraneelbhattacharjee/capitolcampaign.git
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+# Navigate to the project directory
+cd capitolcampaign
 
-### Analyzing the Bundle Size
+# Install dependencies
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+# Start the development server
+npm start
+```
 
-### Making a Progressive Web App
+### Available Scripts
+- `npm start` - Runs the app in development mode
+- `npm run build` - Builds the app for production
+- `npm test` - Launches the test runner
+- `npm run eject` - Ejects from Create React App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 📱 Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- **Responsive Design** - Optimized for all devices
+- **Modern UI/UX** - Professional, patriotic design
+- **Progressive Web App** - Works offline and installable
+- **SEO Optimized** - Search engine friendly
+- **Accessibility** - WCAG compliant
+- **Performance** - Fast loading and optimized
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🛠️ Technology Stack
 
-### `npm run build` fails to minify
+- **Frontend**: React.js
+- **Styling**: CSS3 with responsive design
+- **Icons**: Font Awesome
+- **Fonts**: Google Fonts
+- **Deployment**: Netlify/Vercel ready
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 📞 Contact
+
+**Capitol Campaigns**  
+📍 Sacramento, CA  
+📧 [Contact us through our website](https://capitolcampaigns.com)  
+🌐 [Visit our website](https://capitolcampaigns.com)
+
+---
+
+## 📄 License
+
+This project is proprietary to Capitol Campaigns. All rights reserved.
+
+---
+
+<div align="center">
+  <p><em>Dedicated • Creative • Cost-Effective</em></p>
+  <p><strong>Your Success is Our Mission</strong></p>
+</div>
